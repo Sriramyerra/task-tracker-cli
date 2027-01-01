@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "description": "Buy groceries",
+        "status": "done",
+        "createdAt": "2027-01-01T18:51:33",
+        "updatedAt": "2027-01-01T18:52:55"
+    },
+    {
+        "id": 2,
+        "description": "prepare for placements",
+        "status": "todo",
+        "createdAt": "2027-01-01T18:51:56",
+        "updatedAt": "2027-01-01T18:51:56"
+    }
+]
